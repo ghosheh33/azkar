@@ -1,0 +1,14 @@
+body { width: 380px; font-family: sans-serif; background: #f8f9fa; margin: 0; padding: 15px; }
+.mohtawa { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); border-radius: 12px; padding: 15px; box-shadow: 0 8px 16px rgba(0,0,0,0.05); text-align: center; }
+h2 { margin-top: 0; color: #333; }
+.azrar { display: flex; margin-bottom: 15px; background: #e9ecef; border-radius: 8px; padding: 4px; }
+.azrar button { flex: 1; padding: 10px; border: none; background: transparent; cursor: pointer; font-weight: bold; color: #6c757d; }
+.azrar button.faal { background: #fff; color: #0d6efd; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+.bitaqa { background: white; padding: 15px; border-radius: 8px; margin-bottom: 10px; cursor: pointer; transition: 0.2s; border: 1px solid #eee; text-align: right; }
+.bitaqa:hover { border-color: #0d6efd; }
+.nass { font-size: 15px; margin: 0 0 10px 0; color: #2b2b2b; }
+.addad { background: #0d6efd; color: white; padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: bold; }
+#risalat_tam { background: #d1e7dd; color: #0f5132; padding: 20px; border-radius: 8px; margin-bottom: 15px; font-weight: bold; }
+.zir_sagheer { background: none; border: none; color: #999; cursor: pointer; font-size: 11px; margin-top: 10px; }
+.zir_sagheer:hover { color: #666; text-decoration: underline; }
+.makhfi { display: none !important; }
